@@ -1,62 +1,55 @@
+
+
 # Quantum Excellium — Strategic IP Portfolio
 
-[![self-check](https://github.com/Quantum-Architecture/strategic-ip-portfolio/actions/workflows/public-repo.yml/badge.svg)](https://github.com/Quantum-Architecture/strategic-ip-portfolio/actions/workflows/public-repo.yml)
+**Deep Tech | Strategic Intellectual Property | Sovereign AI**
 
-Controlled, non-enabling public summaries of Quantum Excellium strategic intellectual property.
+Quantum Excellium develops a portfolio of proprietary
+technologies addressing strategic challenges in artificial
+intelligence, digital trust and technological sovereignty.
 
-All references below are **patent applications, not granted patents**. Five have received disclosure and free-exploitation clearance after the French Ministry of the Armed Forces review; the sixth is awaiting its written clearance and is therefore listed by number only.
+## Patent application portfolio
 
-## Public filing map
+The portfolio comprises seven French patent applications
+filed with INPI. 
 
-| INPI reference | Filed | Status (INPI portal, 27 Sep 2026) | Public functional area |
-|---|---|---|---|
-| FR2605737 | 30/04/2026 | under examination | Adaptive orchestration and constrained-compute awareness |
-| FR2605738 | 30/04/2026 | under examination | Self-regenerating hardware cryptography |
-| FR2606226 | 08/05/2026 | under examination | AI-model and runtime integrity |
-| FR2608919 | 29/06/2026 | under examination | Runtime telemetry and regulation |
-| FR2608994 | 30/06/2026 | under examination | Authenticated data lifecycle and verifiable closure |
-| FR2612159 | 09/09/2026 | admissibility stage | *withheld until written disclosure clearance* |
+| INPI reference | Technology |
+|---|---|
+| FR2605737 | Quantum PI |
+| FR2605738 | HW-CRYPTO |
+| FR2606226 | CONSCIENTIUM-BIND |
+| FR2608919 | KARDIA-QE |
+| FR2608994 | BTT |
+| FR2612159 | RTHMF |
+| FR2614147 | QEC |
 
-## Disclosure rule
+QEC is an invention relating to the automated control
+of artificial intelligence software agent outputs.
 
-Published:
-- problem addressed;
-- public functional purpose;
-- deployment context;
-- non-sensitive evidence categories;
-- integration boundaries.
+## Intellectual property and confidentiality
 
-Not published:
-- enabling algorithms;
-- claim-construction detail;
-- internal thresholds or weights;
-- cryptographic secrets;
-- unpublished source code;
-- defence-sensitive material;
-- confidential test harnesses.
+Public information is intentionally restricted to
+institutional positioning and authorised descriptions.
 
-## Evidence policy
+Technical architectures, implementation specifications,
+proprietary source code and detailed evaluation materials
+are reserved for qualified prospective partners under
+appropriate confidentiality arrangements.
 
-Public evidence is separated from enabling IP.
+## Strategic collaboration
 
-Examples:
-- governed AI evidence → `qec-governed-agent-demo`;
-- audit-chain verification → `ledger-verify`;
-- QEC architecture → `qec-overview`.
+Quantum Excellium welcomes discussions concerning:
 
-## Status language
+- Intellectual property licensing
+- Strategic technology partnerships
+- Confidential industrial evaluation
+- International research and development collaboration
 
-Preferred:
-- “patent application”;
-- “patent filing”;
-- “filed with INPI”;
-- “public functional summary”.
+## Contact
 
-Avoid “granted patent” unless formally granted.
+**Catherine Marango**
+Founder & Deep Tech Inventor
 
-## Commercial access
+[Quantum Excellium](https://quantumexcellium.com)
 
-Technology licensing and controlled technical evaluation:
-https://quantumexcellium.com
-
-Contact: contact@quantumexcellium.com
+[LinkedIn](https://www.linkedin.com/in/catherinechantalmarango/)
